@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>栾志康 | Zhikang Luan — 学术主页</title>
+<title>栾志康 | Zhikang Luan — AI × 地球科学</title>
 <style>
 /* SECTION: base */
 :root{
@@ -32,7 +32,7 @@ nav.top a.navlink:hover{color:var(--accent);text-decoration:none;background:var(
 nav.top a.navlink.active{color:var(--accent);background:var(--accent-soft)}
 #langBtn{position:absolute;right:12px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 14px;font-size:13px;color:var(--muted);cursor:pointer}
 #langBtn:hover{color:var(--accent);border-color:var(--accent)}
-@media (max-width:720px){#langBtn{position:static;margin-left:6px}}
+@media (max-width:820px){#langBtn{position:static;margin-left:6px}}
 
 /* SECTION: about */
 section{padding:52px 0 8px}
@@ -79,12 +79,17 @@ ol.pubs li.pub{display:grid;grid-template-columns:96px 1fr;gap:20px;padding:20px
 .empty{color:var(--muted);padding:24px 0;text-align:center;display:none}
 @media (max-width:720px){ol.pubs li.pub{grid-template-columns:1fr;gap:8px}.pub .badge{text-align:left;display:flex;gap:10px;align-items:baseline}}
 
-/* SECTION: research */
-.res-card{border:1px solid var(--line);border-radius:10px;padding:22px 24px;margin-bottom:18px;background:#fff}
+/* SECTION: projects & research */
+.res-card{border:1px solid var(--line);border-radius:10px;padding:22px 24px;margin-bottom:18px;background:#fff;min-width:0}
 .res-card:hover{box-shadow:0 4px 16px rgba(28,35,51,.08)}
 .res-card .period{font-size:13px;color:var(--accent);font-weight:600;letter-spacing:.5px}
 .res-card h3{font-size:17.5px;margin:6px 0 10px}
-.res-card p{font-size:15px;color:#333c4d}
+.res-card p{font-size:15px;color:#333c4d;margin-bottom:8px}
+.res-card ul{margin:0 0 10px 20px;font-size:14.5px;color:#333c4d}
+.res-card ul li{margin-bottom:5px}
+.res-card .stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.res-card .stack span{background:var(--accent-soft);color:var(--accent);border-radius:4px;padding:2px 9px;font-size:12.5px;font-weight:600}
+.res-card .repo{display:inline-block;margin-top:10px;font-size:13.5px;font-weight:600}
 
 /* SECTION: education */
 .edu-item{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:12px 0}
@@ -94,7 +99,7 @@ ol.pubs li.pub{display:grid;grid-template-columns:96px 1fr;gap:20px;padding:20px
 @media (max-width:720px){.edu-item{grid-template-columns:1fr;gap:2px}}
 h3.sub-h{font-size:17px;margin:26px 0 10px;font-family:var(--serif)}
 .skills{display:flex;flex-wrap:wrap;gap:8px}
-.skills .grp{border:1px solid var(--line);border-radius:8px;padding:8px 14px;font-size:14px;background:#fbfcfe}
+.skills .grp{border:1px solid var(--line);border-radius:8px;padding:8px 14px;font-size:14px;background:#fbfcfe;min-width:0}
 .skills .grp b{color:var(--accent);margin-right:6px}
 ul.honors{list-style:none;margin-top:4px}
 ul.honors li{padding:6px 0 6px 22px;position:relative;font-size:15px}
@@ -102,7 +107,7 @@ ul.honors li::before{content:"◆";position:absolute;left:2px;color:var(--accent
 
 /* SECTION: contact & footer */
 .contact-grid{display:flex;flex-wrap:wrap;gap:14px}
-.contact-grid a,.contact-grid .citem{border:1px solid var(--line);border-radius:10px;padding:14px 20px;font-size:15px;color:var(--ink);display:inline-flex;align-items:center;gap:10px;background:#fbfcfe}
+.contact-grid a,.contact-grid .citem{border:1px solid var(--line);border-radius:10px;padding:14px 20px;font-size:15px;color:var(--ink);display:inline-flex;align-items:center;gap:10px;background:#fbfcfe;min-width:0}
 .contact-grid .citem b,.contact-grid a b{color:var(--accent)}
 footer{margin-top:64px;border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:13.5px;text-align:center}
 
@@ -118,7 +123,7 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:26px 0 40px;colo
   <div class="wrap">
     <h1><span data-i18n="name">栾志康</span></h1>
     <div class="sub">
-      <span data-i18n="tagline">地球科学博士 · 机器学习 × 地质科学交叉研究</span>
+      <span data-i18n="tagline">地球科学博士（浙江大学）· AI 算法 × 数据科学 × 地球科学</span>
     </div>
   </div>
 </header>
@@ -129,6 +134,7 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:26px 0 40px;colo
     <a class="navlink active" href="#about" data-i18n="nav_about">关于</a>
     <a class="navlink" href="#news" data-i18n="nav_news">动态</a>
     <a class="navlink" href="#publications" data-i18n="nav_pubs">论文</a>
+    <a class="navlink" href="#projects" data-i18n="nav_projects">工程项目</a>
     <a class="navlink" href="#research" data-i18n="nav_research">研究</a>
     <a class="navlink" href="#education" data-i18n="nav_edu">教育经历</a>
     <a class="navlink" href="#contact" data-i18n="nav_contact">联系</a>
@@ -147,12 +153,14 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:26px 0 40px;colo
       <div class="avatar-fallback" id="avatarFallback">栾</div>
     </div>
     <div class="about-text">
-      <p data-i18n="bio1">我是栾志康，浙江大学地球科学学院矿物学、岩石学、矿床学博士（2021.9 – 2026.12），本科毕业于中国地质大学（武汉）地质学国际班。我的研究专注于将机器学习与地球科学深度融合，用数据驱动的方法解决复杂地质问题。</p>
-      <p data-i18n="bio2">我以第一作者身份在《Chemical Geology》（中科院一区）发表论文，提出新的地球化学数据融合模型；作为核心贡献者参与发表《Nature Communications》《National Science Review》《Geology》等顶级期刊论文共 6 篇，主导多源异构数据的清洗、特征工程与机器学习模型构建。</p>
-      <p data-i18n="bio3">我致力于将 AI 赋能地质的前沿技术应用于油气精准勘探、盆地演化分析及三维地质建模等高价值场景，驱动传统地质行业向智能化、数字化转型。</p>
+      <p data-i18n="bio1">我是栾志康，浙江大学地球科学学院矿物学、岩石学、矿床学博士（预计 2026.12 毕业），本科毕业于中国地质大学（武汉）地质学国际班。深耕「人工智能 × 地球科学」交叉领域，可胜任 AI 算法、数据科学、矿产智能预测、地质数据建模与能源勘探等多类岗位。</p>
+      <p data-i18n="bio2">机器学习与建模：掌握「多源异构数据融合 → 特征工程 → 模型研发 → 地质解释」全流程，熟练运用 XGBoost / CatBoost / PyTorch，最优模型 R² 达 0.87、古俯冲参数恢复准确率 89%。科研产出合计 7 篇：第一作者《Chemical Geology》1 篇，合作《Nature Communications》等顶刊 6 篇。</p>
+      <p data-i18n="bio3">大模型与工程化：独立完成 4 个可运行项目，覆盖多智能体编排、RAG 检索与引用校验、全栈机器学习实验平台；技术栈涵盖 Python / C++ / SQL、React + FastAPI、Node.js / Express，并熟练使用主流 AI 编程智能体完成代码生成、调试、重构与工程化交付。</p>
       <div class="about-links">
         <a href="mailto:zinkluan@zju.edu.cn">✉ zinkluan@zju.edu.cn</a>
         <a href="https://scholar.google.com/citations?user=HuLDoXUAAAAJ&hl=en" target="_blank" rel="noopener">🎓 Google Scholar</a>
+        <a href="https://github.com/happyzink" target="_blank" rel="noopener">⌨ GitHub · happyzink</a>
+        <a href="https://luanzhikang.github.io/" target="_blank" rel="noopener">🌐 <span data-i18n="l_homepage">个人主页</span></a>
       </div>
     </div>
   </div>
@@ -176,6 +184,12 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:26px 0 40px;colo
   <div class="empty" id="pubEmpty" data-i18n="pub_empty">该分类下暂无论文</div>
 </section>
 
+<!-- SECTION: projects -->
+<section id="projects">
+  <h2 data-i18n="h_projects">工程项目</h2>
+  <div id="projList"></div>
+</section>
+
 <!-- SECTION: research -->
 <section id="research">
   <h2 data-i18n="h_research">研究项目</h2>
@@ -187,7 +201,7 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:26px 0 40px;colo
   <h2 data-i18n="h_edu">教育与荣誉</h2>
   <div class="edu-item">
     <div class="when">2021.9 – 2026.12</div>
-    <div class="what"><b data-i18n="edu1s">浙江大学 · 地球科学学院</b><span data-i18n="edu1d">矿物学、岩石学、矿床学 · 理学博士</span></div>
+    <div class="what"><b data-i18n="edu1s">浙江大学 · 地球科学学院</b><span data-i18n="edu1d">矿物学、岩石学、矿床学 · 理学博士（研究方向：机器学习驱动的地质大数据建模与参数反演）</span></div>
   </div>
   <div class="edu-item">
     <div class="when">2017.9 – 2021.6</div>
@@ -207,7 +221,10 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:26px 0 40px;colo
   <div class="contact-grid">
     <a href="mailto:zinkluan@zju.edu.cn"><b>Email</b> zinkluan@zju.edu.cn</a>
     <div class="citem"><b data-i18n="c_phone">电话</b> (+86) 138-5184-1986</div>
+    <div class="citem"><b data-i18n="c_city">意向城市</b> <span data-i18n="c_city_v">南京 · 杭州</span></div>
     <a href="https://scholar.google.com/citations?user=HuLDoXUAAAAJ&hl=en" target="_blank" rel="noopener"><b>Google Scholar</b> <span data-i18n="c_profile">学术主页</span></a>
+    <a href="https://github.com/happyzink" target="_blank" rel="noopener"><b>GitHub</b> happyzink</a>
+    <a href="https://luanzhikang.github.io/" target="_blank" rel="noopener"><b data-i18n="l_homepage">个人主页</b> luanzhikang.github.io</a>
   </div>
 </section>
 
@@ -216,43 +233,235 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:26px 0 40px;colo
 <!-- SECTION: footer -->
 <footer>
   <div class="wrap">
-    <span data-i18n="footer">© 2026 栾志康 · 本页更新于 2026 年 8 月</span>
+    <span data-i18n="footer">© 2026 栾志康 · 本页更新于 2026 年 12 月</span>
   </div>
 </footer>
 
 <div id="toast" role="status"></div>
 
-<script src="assets/data.js"></script>
+<script>
+/* SECTION: site-data */
+window.SITE = {
+  avatar: "https://workspace-cdn.uzone.com/c6e2ab084c7c445ab8f02f4a6e607d44/o/1796402540304-c.png?auth_key=1798994540-0-0-17b146e9c68e52a31a701fb97d59ab46&ud=ai_claw-pc_cowork-1796402540-4-206-35-ai_claw",
+  scholar: "https://scholar.google.com/citations?user=HuLDoXUAAAAJ&hl=en",
+  github: "https://github.com/happyzink",
+  homepage: "https://luanzhikang.github.io/",
+  email: "zinkluan@zju.edu.cn",
+  phone: "(+86) 138-5184-1986",
+  news: [
+    { date: "2026-12", zh: "预计于 2026 年 12 月获得浙江大学理学博士学位；求职方向：AI 算法 / 数据科学 / 矿产智能预测 / 地质数据建模 / 能源勘探。", en: "Expected to receive the Ph.D. from Zhejiang University in Dec 2026; open to roles in AI algorithms, data science, intelligent mineral prediction, geological data modelling and energy exploration." },
+    { date: "2025-09", zh: "第一作者论文发表于《Chemical Geology》（中科院一区），提出基于机器学习的冈底斯地体隆升研究新框架。", en: "First-author paper published in Chemical Geology (CAS Q1), proposing a machine-learning framework for the uplift history of the Gangdese terrane." },
+    { date: "2025-08", zh: "合作论文发表于《National Science Review》，揭示冥古宙地壳由汇聚板块构造作用形成。", en: "Co-authored paper published in National Science Review, revealing that Earth's Hadean crust formed via operation of convergent tectonics." },
+    { date: "2025-07", zh: "参加 Goldschmidt 2025 大会（布拉格）并作张贴报告。", en: "Poster presentation at Goldschmidt 2025 (Prague)." },
+    { date: "2025-06", zh: "荣获比亚迪奖学金（2025）。", en: "Awarded the BYD Scholarship (2025)." },
+    { date: "2025-01", zh: "合作论文发表于《Geochemistry, Geophysics, Geosystems》，建立评估 TTG 熔融压力条件的机器学习模型。", en: "Co-authored paper published in Geochemistry, Geophysics, Geosystems, building a machine-learning model for assessing melting pressure conditions of TTG genesis." },
+    { date: "2024-12", zh: "合作论文发表于《Geology》，实现洋中脊玄武岩 CO2 含量的机器学习预测。", en: "Co-authored paper published in Geology on machine-learning prediction of CO2 content in mid-ocean ridge basalts." },
+    { date: "2024-11", zh: "参加中国地球科学联合学术年会（厦门）并作口头报告。", en: "Oral presentation at the Joint Annual Meeting of Earth Sciences of China (Xiamen)." },
+    { date: "2024-04", zh: "参加 EGU 2024 大会（维也纳）并作口头报告。", en: "Oral presentation at EGU 2024 (Vienna)." },
+    { date: "2023-04", zh: "参加第 18 届中国矿物岩石地球化学学会学术年会（合肥）并作口头报告。", en: "Oral presentation at the 18th CSMPG Annual Meeting (Hefei)." },
+    { date: "2022-12", zh: "合作论文发表于《Nature Communications》；同年于第二届全国地学研究生论坛（长春）作口头报告并获优秀报告奖。", en: "Co-authored paper published in Nature Communications; received the Outstanding Presentation Award at the 2nd National Geoscience Graduate Forum (Changchun)." },
+    { date: "2022-07", zh: "参加 Goldschmidt 2022 大会（夏威夷）并作口头报告。", en: "Oral presentation at Goldschmidt 2022 (Hawaii)." },
+    { date: "2021-12", zh: "合作论文发表于《Nature Communications》，揭示太古宙大型水平板块运动。", en: "Co-authored paper published in Nature Communications, demonstrating large Archean horizontal plate motions." }
+  ],
+  pubs: [
+    {
+      year: 2025, tag: "Chemical Geology", first: true,
+      title: "The protracted role of India-Eurasia collision in the uplift of the Gangdese terrane revealed by machine learning",
+      authors: [["Z. Luan", true], ["J. Liu", false], ["Y. Hao", false], ["J. ZhangZhou", false], ["Q. Xia", false], ["C. Su", false], ["E. Hanski", false], ["J. Zhou", false], ["T. Lei", false]],
+      venue: "Chemical Geology, 123022",
+      noteZh: "第一作者 · 中科院一区", noteEn: "First author · CAS Q1",
+      link: "https://www.sciencedirect.com/science/article/abs/pii/S0009254125004127",
+      doi: "10.1016/j.chemgeo.2025.123022",
+      bib: "@article{luan2025protracted,\n  title={The protracted role of India-Eurasia collision in the uplift of the Gangdese terrane revealed by machine learning},\n  author={Luan, Zhikang and Liu, Jia and Hao, Yantao and ZhangZhou, J. and Xia, Qunke and Su, Chan and Hanski, Eero and Zhou, J. and Lei, T.},\n  journal={Chemical Geology},\n  pages={123022},\n  year={2025},\n  publisher={Elsevier}\n}"
+    },
+    {
+      year: 2025, tag: "Natl. Sci. Rev.", first: false,
+      title: "Earth's Hadean crust formed via operation of convergent tectonics",
+      authors: [["D. Lu", false], ["J. Liu", false], ["Q. Xia", false], ["Z. Luan", true], ["et al.", false]],
+      venue: "National Science Review, 12(8), nwaf230",
+      noteZh: "合作 · 顶级期刊", noteEn: "Co-authored · top journal",
+      link: "https://doi.org/10.1093/nsr/nwaf230",
+      doi: "10.1093/nsr/nwaf230",
+      bib: "@article{lu2025hadean,\n  title={Earth's Hadean crust formed via operation of convergent tectonics},\n  author={Lu, D. and Liu, J. and Xia, Q. and Luan, Zhikang and others},\n  journal={National Science Review},\n  volume={12},\n  number={8},\n  pages={nwaf230},\n  year={2025}\n}"
+    },
+    {
+      year: 2025, tag: "G3", first: false,
+      title: "Machine Learning Model for Assessing Melting Pressure Conditions of the TTG Genesis: Implications for the Timing of the Onset of Global Plate Tectonics",
+      authors: [["D. Lu", false], ["J. Liu", false], ["Q. Xia", false], ["Z. Luan", true], ["et al.", false]],
+      venue: "Geochemistry, Geophysics, Geosystems, 26(11), e2025GC012503",
+      noteZh: "合作", noteEn: "Co-authored",
+      link: "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025GC012503",
+      doi: "10.1029/2025GC012503",
+      bib: "@article{lu2025ttg,\n  title={Machine Learning Model for Assessing Melting Pressure Conditions of the TTG Genesis},\n  author={Lu, D. and Liu, J. and Xia, Q. and Luan, Zhikang and others},\n  journal={Geochemistry, Geophysics, Geosystems},\n  volume={26},\n  number={11},\n  pages={e2025GC012503},\n  year={2025}\n}"
+    },
+    {
+      year: 2024, tag: "Geology", first: false,
+      title: "Prediction of CO2 content in mid-ocean ridge basalts via a machine learning approach",
+      authors: [["T.-T. Lei", false], ["J. Liu", false], ["Q.-K. Xia", false], ["J.-J. Zhou", false], ["Z.-K. Luan", true]],
+      venue: "Geology, 52(12), 901-905",
+      noteZh: "合作", noteEn: "Co-authored",
+      link: "https://doi.org/10.1130/G52513.1",
+      doi: "10.1130/G52513.1",
+      bib: "@article{lei2024co2,\n  title={Prediction of CO2 content in mid-ocean ridge basalts via a machine learning approach},\n  author={Lei, Ting-Ting and Liu, Jia and Xia, Qun-Ke and Zhou, Jin-Jia and Luan, Zhi-Kang},\n  journal={Geology},\n  volume={52},\n  number={12},\n  pages={901--905},\n  year={2024}\n}"
+    },
+    {
+      year: 2022, tag: "Nat. Commun.", first: false,
+      title: "Passive margins in accreting Archaean archipelagos signal continental stability promoting early atmospheric oxygen rise",
+      authors: [["Y. Peng", false], ["T. Kusky", false], ["L. Wang", false], ["Z. Luan", true], ["et al.", false]],
+      venue: "Nature Communications, 13(1), 7821",
+      noteZh: "合作 · 顶级期刊", noteEn: "Co-authored · top journal",
+      link: "https://www.nature.com/articles/s41467-022-35559-w",
+      doi: "10.1038/s41467-022-35559-w",
+      bib: "@article{peng2022passive,\n  title={Passive margins in accreting Archaean archipelagos signal continental stability promoting early atmospheric oxygen rise},\n  author={Peng, Yaying and Kusky, Timothy and Wang, Lu and Luan, Zhikang and others},\n  journal={Nature Communications},\n  volume={13},\n  number={1},\n  pages={7821},\n  year={2022}\n}"
+    },
+    {
+      year: 2021, tag: "Nat. Commun.", first: false,
+      title: "Alpine-style nappes thrust over ancient North China continental margin demonstrate large Archean horizontal plate motions",
+      authors: [["Y. Zhong", false], ["T. Kusky", false], ["L. Wang", false], ["A. Polat", false], ["X. Liu", false], ["Y. Peng", false], ["Z. Luan", true], ["et al.", false]],
+      venue: "Nature Communications, 12, 6172",
+      noteZh: "合作 · 顶级期刊", noteEn: "Co-authored · top journal",
+      link: "https://www.nature.com/articles/s41467-021-26395-5",
+      doi: "10.1038/s41467-021-26395-5",
+      bib: "@article{zhong2021alpine,\n  title={Alpine-style nappes thrust over ancient North China continental margin demonstrate large Archean horizontal plate motions},\n  author={Zhong, Y. and Kusky, T. and Wang, L. and Polat, A. and Liu, X. and Peng, Y. and Luan, Zhikang and others},\n  journal={Nature Communications},\n  volume={12},\n  pages={6172},\n  year={2021}\n}"
+    }
+  ],
+  projects: [
+    {
+      zhTitle: "多智能体论文盲审仿真系统", enTitle: "Multi-Agent Thesis Blind-Review Simulation",
+      repo: "https://github.com/happyzink/ThesisBlind-Agent-",
+      stack: ["Multi-Agent", "LLM API", "JSON / Markdown", "本地服务 API"],
+      zhPoints: [
+        "多智能体编排：设计「解构 → 小同行 / 大同行 / 方法学 / 规范自洽 / 格式合规 → 主席仲裁」的多路并行审查 + 汇总仲裁拓扑，用角色化 Prompt 约束各专家职责与输出结构。",
+        "长文本处理：针对约 7 万字博士论文实现自动分章切分与逐章精读，解决整篇截断导致的「假审」问题。",
+        "多模型接入：抽象统一的 OpenAI 兼容接口层，支持 DeepSeek / Kimi / 通义 / 智谱 / Ollama 等任意端点，可按 Agent 分配不同模型。",
+        "工程化产出：审查结果结构化落盘为 JSON 与 Markdown 整改路线图，提供本地服务 API、历史结果回读与多格式导出。"
+      ],
+      enPoints: [
+        "Agent orchestration: a parallel multi-reviewer topology (deconstruction → domain / broad / methodology / consistency / format reviewers → chair arbitration) with role-constrained prompts.",
+        "Long-document handling: automatic chapter splitting and per-chapter close reading of a ~70k-word dissertation, avoiding truncation-induced fake reviews.",
+        "Multi-model access: a unified OpenAI-compatible interface layer supporting DeepSeek / Kimi / Tongyi / Zhipu / Ollama endpoints, with per-agent model assignment.",
+        "Engineering output: structured JSON plus a Markdown remediation roadmap, local service API, history reload and multi-format export."
+      ]
+    },
+    {
+      zhTitle: "多智能体创意生成引擎", enTitle: "Multi-Agent Creative Generation Engine",
+      repo: "https://github.com/happyzink/vibe-creator-engine",
+      stack: ["Node.js / Express", "React / Vite", "SSE", "Creator-Critic 闭环"],
+      zhPoints: [
+        "双 Agent 自循环：Creator（生成）与 Critic（评审）在打分反馈闭环中迭代，最多 3 轮；未达标时输出历史最高分版本，保证不空手。",
+        "可打分的评审规则：Critic 从视觉、文案、交互、可用性四个维度打分并设一票否决项，规则固化为可执行标准，反馈直接用于下一轮重写。",
+        "实时流交互：基于 SSE 推送生成全过程事件，前端实时显示每轮状态。",
+        "前后端与安全：Node.js + Express 后端、React + Vite 前端，实现用户注册登录与作品隔离、CORS 白名单、速率限制与 iframe 沙箱。"
+      ],
+      enPoints: [
+        "Dual-agent self-loop: Creator and Critic iterate in a scoring-feedback loop (max 3 rounds); the best historical version is returned if thresholds are unmet.",
+        "Scorable review rules: the Critic scores visual, copy, interaction and usability dimensions with veto items, codified as executable standards feeding the next rewrite.",
+        "Real-time streaming: SSE pushes the full generation event stream; the frontend shows per-round status live.",
+        "Full-stack & security: Node.js + Express backend, React + Vite frontend, with auth and work isolation, CORS allowlist, rate limiting and iframe sandboxing."
+      ]
+    },
+    {
+      zhTitle: "GeoChem-RAG｜岩石地球化学文献证据检索与问答系统", enTitle: "GeoChem-RAG: Evidence-Grounded Geochemistry Literature QA",
+      repo: "https://github.com/happyzink/Geochem-RAG",
+      stack: ["Python", "Dense + BM25 + RRF", "SHA-256 去重", "引用校验"],
+      zhPoints: [
+        "端到端 RAG：PDF 逐页抽取、页内分块与质量标记，JSONL 持久化并用 SHA-256 去重，支持全量语料可续跑导入。",
+        "混合检索：Dense + BM25 + RRF 三路融合检索，构建地学缩写词典做查询扩展（如 MORB），缓解小语料与跨语言场景的召回问题。",
+        "证据约束回答：每条回答回传论文标题、PDF 页码与原文片段，证据不足时拒答而非套模板；引用合法性校验 80/80 通过，175 项自动化测试通过，固定题集评估脚本可复现对比 dense_only 与 hybrid。"
+      ],
+      enPoints: [
+        "End-to-end RAG: per-page PDF extraction, in-page chunking with quality flags, JSONL persistence and SHA-256 dedup, resumable corpus ingestion.",
+        "Hybrid retrieval: Dense + BM25 + RRF fusion with a geoscience abbreviation dictionary for query expansion (e.g. MORB), improving recall on small / cross-lingual corpora.",
+        "Evidence-grounded answers: every answer returns paper title, PDF page and source snippet, refusing when evidence is insufficient; 80/80 citation-validity checks and 175 automated tests pass, with reproducible dense_only vs hybrid evaluation."
+      ]
+    },
+    {
+      zhTitle: "MLtest｜科研机器学习实验工作台", enTitle: "MLtest: Research ML Experiment Workbench",
+      repo: "https://github.com/happyzink/MLtest",
+      stack: ["React", "FastAPI", "XGBoost / RF / Ridge", "Matplotlib 300dpi"],
+      zhPoints: [
+        "全栈实验平台：React + FastAPI，支持 Excel 上传、目标与特征选择、回归/分类任务切换，封装 XGBoost / RandomForest / Ridge 训练入口。",
+        "分析与导出：相关性矩阵、特征重要性、互信息探索，训练/测试集预测散点图并标注 R² / RMSE / MAE / n；Matplotlib 输出 300dpi PNG/SVG/PDF 论文图并支持中文。",
+        "LLM 辅助调参：后端经 .env 管理 API Key，调用 OpenAI 兼容模型分析训练结果、给出参数建议并自动重跑；模型文件、参数与预测结果打包 ZIP 导出。"
+      ],
+      enPoints: [
+        "Full-stack workbench: React + FastAPI with Excel upload, target/feature selection, regression/classification switching and wrapped XGBoost / RandomForest / Ridge training entries.",
+        "Analysis & export: correlation matrix, feature importance, mutual information, train/test prediction scatter plots annotated with R² / RMSE / MAE / n; 300dpi PNG/SVG/PDF publication figures with Chinese support.",
+        "LLM-assisted tuning: backend manages API keys via .env, calls OpenAI-compatible models to analyse results, suggest parameters and auto-rerun; models, params and predictions exported as ZIP."
+      ]
+    }
+  ],
+  research: [
+    {
+      periodZh: "2021 – 2025", periodEn: "2021 – 2025",
+      zhTitle: "全球造山带地壳厚度演化重建：多源地质数据融合与机器学习预测模型",
+      enTitle: "Crustal Thickness Evolution of Global Orogens: Multi-Source Fusion & ML Prediction",
+      zhDesc: "融合岩石地球化学、地震层析成像、热年代学三类异构地质数据，经清洗与对齐形成高维结构化数据集；筛选 12 个关键特征，配合 5 折交叉验证与超参调优，模型 R² 达 0.87，较传统地球物理反演方法提升 25%；重建环太平洋、特提斯等 6 个主要造山带 26 亿年以来的厚度变化序列。成果以第一作者发表于《Chemical Geology》。",
+      enDesc: "Fused geochemical, seismic tomographic and thermochronological data into a high-dimensional structured dataset; screened 12 key features with 5-fold cross-validation and hyperparameter tuning, reaching R² = 0.87 (25% over traditional geophysical inversion). Reconstructed 2.6 Gyr thickness histories of six major orogens. First-author publication in Chemical Geology."
+    },
+    {
+      periodZh: "2023 – 至今", periodEn: "2023 – present",
+      zhTitle: "基于机器学习的古俯冲带参数反演模型",
+      enTitle: "Machine-Learning Inversion of Paleo-Subduction Parameters",
+      zhDesc: "构建 CatBoost 多模态参数预测模型，处理俯冲角度、板片深度、汇聚速率等高维结构化地质变量，实现古地质参数定量恢复，准确率达 89%；完成特征重要性分析与模型可解释性验证，成功恢复西太平洋、安第斯等 4 个典型俯冲带自中生代以来的古俯冲参数演化序列。",
+      enDesc: "Built a CatBoost multimodal parameter-prediction model over subduction angle, slab depth and convergence rate, quantitatively restoring paleo-parameters with 89% accuracy; completed feature-importance and interpretability validation, recovering Mesozoic-to-present evolution for four typical subduction zones (West Pacific, Andes, etc.)."
+    },
+    {
+      periodZh: "2019 – 2021", periodEn: "2019 – 2021",
+      zhTitle: "华北克拉通中部造山带被动陆源碎屑锆石研究",
+      enTitle: "Detrital Zircon Study of the Passive Margin, Central North China Craton",
+      zhDesc: "系统采集并分析 800 余颗碎屑锆石的 U-Pb 年龄与 Hf 同位素组成（LA-ICP-MS），完成多源同位素数据关联分析与物源判别；识别太古宙（2.7–2.5 Ga）与古元古代（2.1–1.8 Ga）两组年龄峰值，构建古元古代被动陆缘沉积−构造演化模型。成果合作发表于《Nature Communications》。",
+      enDesc: "Analyzed U-Pb ages and Hf isotopes of 800+ detrital zircons (LA-ICP-MS) with multi-source isotope correlation and provenance discrimination; identified Archean (2.7–2.5 Ga) and Paleoproterozoic (2.1–1.8 Ga) age peaks and built a depositional-tectonic evolution model for the Paleoproterozoic passive margin. Co-published in Nature Communications."
+    }
+  ]
+};
+</script>
 <script>
 /* SECTION: i18n */
 var LANG = "zh";
 var I18N = {
   zh: {
-    name:"栾志康", tagline:"地球科学博士 · 机器学习 × 地质科学交叉研究",
-    nav_about:"关于", nav_news:"动态", nav_pubs:"论文", nav_research:"研究", nav_edu:"教育经历", nav_contact:"联系",
-    h_about:"关于我", h_news:"学术动态", h_pubs:"代表性论文", h_research:"研究项目", h_edu:"教育与荣誉", h_skills:"技能专长", h_honors:"荣誉奖项", h_contact:"联系方式",
-    bio1:"我是栾志康，浙江大学地球科学学院矿物学、岩石学、矿床学博士（2021.9 – 2026.12），本科毕业于中国地质大学（武汉）地质学国际班。我的研究专注于将机器学习与地球科学深度融合，用数据驱动的方法解决复杂地质问题。",
-    bio2:"我以第一作者身份在《Chemical Geology》（中科院一区）发表论文，提出新的地球化学数据融合模型；作为核心贡献者参与发表《Nature Communications》《National Science Review》《Geology》等顶级期刊论文共 6 篇，主导多源异构数据的清洗、特征工程与机器学习模型构建。",
-    bio3:"我致力于将 AI 赋能地质的前沿技术应用于油气精准勘探、盆地演化分析及三维地质建模等高价值场景，驱动传统地质行业向智能化、数字化转型。",
+    name:"栾志康", tagline:"地球科学博士（浙江大学）· AI 算法 × 数据科学 × 地球科学",
+    nav_about:"关于", nav_news:"动态", nav_pubs:"论文", nav_projects:"工程项目", nav_research:"研究", nav_edu:"教育经历", nav_contact:"联系",
+    h_about:"关于我", h_news:"学术动态", h_pubs:"代表性论文", h_projects:"工程项目", h_research:"研究项目", h_edu:"教育与荣誉", h_skills:"技能专长", h_honors:"荣誉奖项", h_contact:"联系方式",
+    bio1:"我是栾志康，浙江大学地球科学学院矿物学、岩石学、矿床学博士（预计 2026.12 毕业），本科毕业于中国地质大学（武汉）地质学国际班。深耕「人工智能 × 地球科学」交叉领域，可胜任 AI 算法、数据科学、矿产智能预测、地质数据建模与能源勘探等多类岗位。",
+    bio2:"机器学习与建模：掌握「多源异构数据融合 → 特征工程 → 模型研发 → 地质解释」全流程，熟练运用 XGBoost / CatBoost / PyTorch，最优模型 R² 达 0.87、古俯冲参数恢复准确率 89%。科研产出合计 7 篇：第一作者《Chemical Geology》1 篇，合作《Nature Communications》等顶刊 6 篇。",
+    bio3:"大模型与工程化：独立完成 4 个可运行项目，覆盖多智能体编排、RAG 检索与引用校验、全栈机器学习实验平台；技术栈涵盖 Python / C++ / SQL、React + FastAPI、Node.js / Express，并熟练使用主流 AI 编程智能体完成代码生成、调试、重构与工程化交付。",
+    l_homepage:"个人主页", l_repo:"GitHub 仓库",
     f_all:"全部", f_first:"第一作者", f_top:"顶刊合作", pub_empty:"该分类下暂无论文",
-    c_phone:"电话", c_profile:"学术主页",
-    footer:"© 2026 栾志康 · 本页更新于 2026 年 8 月",
+    c_phone:"电话", c_profile:"学术主页", c_city:"意向城市", c_city_v:"南京 · 杭州",
+    footer:"© 2026 栾志康 · 本页更新于 2026 年 12 月",
     l_bib:"BibTeX", l_copy:"复制", l_paper:"论文链接", l_copied:"BibTeX 已复制到剪贴板",
-    skills:[["编程开发","Python · C++ · Git · Linux"],["机器学习","Scikit-learn · XGBoost · CatBoost · PyTorch · 特征工程 · 模型部署"],["大模型应用","Prompt Engineering · RAG 构建 · Agent 开发 · API 集成"],["数据与可视化","Pandas · NumPy · Matplotlib · ENVI · ArcGIS · 遥感图像处理"],["其他","Adobe Illustrator · LaTeX · 学术英语写作"]],
+    skills:[
+      ["机器学习与建模","XGBoost · CatBoost · Scikit-learn · PyTorch · 特征工程 · 交叉验证与超参调优 · 模型可解释性分析"],
+      ["大模型与智能体","Multi-Agent 编排 · Prompt Engineering · RAG 构建 · LLM API 集成 · 长文本结构化处理"],
+      ["数据治理与分析","数据清洗与质控 · 统计建模 · Pandas · NumPy · SQL"],
+      ["编程与工程","Python · C++ · Git · Linux · Node.js / Express · React · FastAPI · SSE"],
+      ["地质专业分析","LA-ICP-MS 数据解析 · 岩石地球化学 · 同位素年代学 · 构造−沉积演化分析 · ENVI · ArcGIS · 遥感图像处理"],
+      ["AI 编程智能体","Codex · Claude Code · WorkBuddy · Qoder · MiMo Code"]
+    ],
     honors:["优秀研究生（2021-2022；2023-2024；2024-2025）","国家奖学金（2017-2018）","比亚迪奖学金（2025）","第二届全国地学研究生论坛 · 优秀报告奖（2022）"]
   },
   en: {
-    name:"Zhikang Luan", tagline:"Ph.D. in Earth Sciences · Machine Learning × Geoscience",
-    nav_about:"About", nav_news:"News", nav_pubs:"Publications", nav_research:"Research", nav_edu:"Education", nav_contact:"Contact",
-    h_about:"About Me", h_news:"News", h_pubs:"Selected Publications", h_research:"Research Projects", h_edu:"Education & Honors", h_skills:"Skills", h_honors:"Honors & Awards", h_contact:"Contact",
-    bio1:"I am Zhikang Luan, a Ph.D. candidate in Mineralogy, Petrology and Economic Geology at the School of Earth Sciences, Zhejiang University (2021.9 – 2026.12). I received my B.Sc. from the International Class of Geology at China University of Geosciences (Wuhan). My research focuses on the deep fusion of machine learning and earth sciences, solving complex geological problems with data-driven methods.",
-    bio2:"I have published a first-author paper in Chemical Geology (CAS Q1), proposing a new geochemical data fusion model, and co-authored a total of 6 papers in top journals including Nature Communications, National Science Review and Geology, leading the cleaning, feature engineering and machine-learning modelling of multi-source heterogeneous data.",
-    bio3:"I am committed to applying AI-empowered geoscience to high-value scenarios such as precise hydrocarbon exploration, basin evolution analysis and 3D geological modelling, driving the intelligent and digital transformation of the traditional geoscience industry.",
+    name:"Zhikang Luan", tagline:"Ph.D. in Earth Sciences (Zhejiang Univ.) · AI Algorithms × Data Science × Geoscience",
+    nav_about:"About", nav_news:"News", nav_pubs:"Publications", nav_projects:"Projects", nav_research:"Research", nav_edu:"Education", nav_contact:"Contact",
+    h_about:"About Me", h_news:"News", h_pubs:"Selected Publications", h_projects:"Engineering Projects", h_research:"Research Projects", h_edu:"Education & Honors", h_skills:"Skills", h_honors:"Honors & Awards", h_contact:"Contact",
+    bio1:"I am Zhikang Luan, a Ph.D. candidate in Mineralogy, Petrology and Economic Geology at the School of Earth Sciences, Zhejiang University (expected Dec 2026), with a B.Sc. from the International Class of Geology at China University of Geosciences (Wuhan). I work at the intersection of AI and earth sciences, and am open to roles in AI algorithms, data science, intelligent mineral prediction, geological data modelling and energy exploration.",
+    bio2:"Machine learning & modelling: I own the full pipeline of multi-source heterogeneous data fusion → feature engineering → model development → geological interpretation, using XGBoost / CatBoost / PyTorch, with a best R² of 0.87 and 89% accuracy in paleo-subduction parameter restoration. Research output totals 7 papers: 1 first-author in Chemical Geology and 6 co-authored in top journals including Nature Communications.",
+    bio3:"LLM & engineering: I independently built 4 runnable projects covering multi-agent orchestration, RAG retrieval with citation verification, and a full-stack ML experiment platform; my stack spans Python / C++ / SQL, React + FastAPI and Node.js / Express, and I use mainstream AI coding agents for code generation, debugging, refactoring and engineering delivery.",
+    l_homepage:"Homepage", l_repo:"GitHub repo",
     f_all:"All", f_first:"First Author", f_top:"Top Journals", pub_empty:"No publications in this category.",
-    c_phone:"Phone", c_profile:"Profile",
-    footer:"© 2026 Zhikang Luan · Last updated Aug 2026",
+    c_phone:"Phone", c_profile:"Profile", c_city:"Target cities", c_city_v:"Nanjing · Hangzhou",
+    footer:"© 2026 Zhikang Luan · Last updated Dec 2026",
     l_bib:"BibTeX", l_copy:"Copy", l_paper:"Paper", l_copied:"BibTeX copied to clipboard",
-    skills:[["Programming","Python · C++ · Git · Linux"],["Machine Learning","Scikit-learn · XGBoost · CatBoost · PyTorch · Feature Engineering · Model Deployment"],["LLM Applications","Prompt Engineering · RAG · Agent Development · API Integration"],["Data & Visualization","Pandas · NumPy · Matplotlib · ENVI · ArcGIS · Remote Sensing"],["Others","Adobe Illustrator · LaTeX · Academic English Writing"]],
+    skills:[
+      ["ML & Modelling","XGBoost · CatBoost · Scikit-learn · PyTorch · Feature Engineering · CV & Hyperparameter Tuning · Interpretability"],
+      ["LLM & Agents","Multi-Agent Orchestration · Prompt Engineering · RAG · LLM API Integration · Long-Text Structuring"],
+      ["Data Governance","Data Cleaning & QC · Statistical Modelling · Pandas · NumPy · SQL"],
+      ["Programming & Engineering","Python · C++ · Git · Linux · Node.js / Express · React · FastAPI · SSE"],
+      ["Geoscience Analysis","LA-ICP-MS · Rock Geochemistry · Isotope Geochronology · Tectonic-Sedimentary Evolution · ENVI · ArcGIS · Remote Sensing"],
+      ["AI Coding Agents","Codex · Claude Code · WorkBuddy · Qoder · MiMo Code"]
+    ],
     honors:["Outstanding Graduate Student (2021-2022; 2023-2024; 2024-2025)","National Scholarship (2017-2018)","BYD Scholarship (2025)","Outstanding Presentation Award, 2nd National Geoscience Graduate Forum (2022)"]
   }
 };
@@ -304,6 +513,19 @@ function renderPubs(){
   $("#pubList").innerHTML = html;
 }
 
+/* SECTION: render-projects */
+function renderProjects(){
+  var html = SITE.projects.map(function(p){
+    var pts = (LANG==="zh"?p.zhPoints:p.enPoints).map(function(x){return '<li>'+esc(x)+'</li>'}).join("");
+    var stack = p.stack.map(function(s){return '<span>'+esc(s)+'</span>'}).join("");
+    return '<div class="res-card"><h3>'+esc(LANG==="zh"?p.zhTitle:p.enTitle)+'</h3>'
+      +'<ul>'+pts+'</ul>'
+      +'<div class="stack">'+stack+'</div>'
+      +'<a class="repo" href="'+p.repo+'" target="_blank" rel="noopener">'+t("l_repo")+' ↗</a></div>';
+  }).join("");
+  $("#projList").innerHTML = html;
+}
+
 /* SECTION: render-research */
 function renderResearch(){
   var html = SITE.research.map(function(r){
@@ -331,10 +553,10 @@ function applyStatic(){
     if(I18N[LANG][k] && typeof I18N[LANG][k] === "string") el.textContent = I18N[LANG][k];
   });
   document.documentElement.lang = LANG==="zh" ? "zh-CN" : "en";
-  document.title = LANG==="zh" ? "栾志康 | Zhikang Luan — 学术主页" : "Zhikang Luan | 栾志康 — Academic Homepage";
+  document.title = LANG==="zh" ? "栾志康 | Zhikang Luan — AI × 地球科学" : "Zhikang Luan | 栾志康 — AI × Geoscience";
   $("#langBtn").textContent = LANG==="zh" ? "EN" : "中文";
 }
-function renderAll(){ applyStatic(); renderNews(); renderPubs(); renderResearch(); renderSkillsHonors(); }
+function renderAll(){ applyStatic(); renderNews(); renderPubs(); renderProjects(); renderResearch(); renderSkillsHonors(); }
 
 /* SECTION: events */
 $("#langBtn").addEventListener("click", function(){
