@@ -603,7 +603,10 @@ function fallbackCopy(text){
 (function(){
   var img = $("#avatarImg");
   img.setAttribute("data-image", SITE.avatar);
-  img.onerror = function(){ img.style.display="none"; var f=$("#avatarFallback"); f.style.display="flex"; };
+  img.onerror = function(){
+    if(!img.dataset.fallback){ img.dataset.fallback = "1"; img.src = "assets/avatar.png"; return; }
+    img.style.display="none"; var f=$("#avatarFallback"); f.style.display="flex";
+  };
   img.src = img.getAttribute("data-image");
 })();
 
